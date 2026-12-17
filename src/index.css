@@ -1,0 +1,19 @@
+:root {
+  font-family: "Noto Sans KR", sans-serif;
+  color: #28231f;
+  background: #faf7f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top:122px; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+@media (max-width: 980px) {
+  html { scroll-padding-top:108px; }
+}

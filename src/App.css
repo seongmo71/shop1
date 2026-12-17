@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Manrope:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --ink: #28231f;
+  --paper: #faf7f1;
+  --cream: #f1eadf;
+  --terra: #b95135;
+  --line: #dcd3c6;
+}
+
+.app { overflow-x: clip; background: var(--paper); }
+.notice { height:34px; position:fixed; top:0; left:0; right:0; z-index:70; display:flex; align-items:center; justify-content:center; gap:12px; background:#2b2521; color:white; font-size:12px; letter-spacing:.04em; }
+.notice b { color:#e9b894; }
+.notice button { border:0; border-bottom:1px solid white; background:none; color:white; cursor:pointer; padding:0; font-size:11px; }
+.header { height:50px; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding:0 5vw; border-bottom:1px solid var(--line); background:rgba(250,247,241,.96); position:fixed; top:34px; left:0; right:0; z-index:60; backdrop-filter:blur(10px); }
+.top-banner { width:100%; height:360px; margin-top:84px; overflow:hidden; background:var(--cream); }
+.top-banner img { width:100%; height:100%; object-fit:cover; object-position:center; }
+.brand { display:flex; align-items:center; gap:10px; width:max-content; }
+.brand-logo { height:42px; width:auto; object-fit:contain; }
+.brand-mark { width:42px; height:42px; display:grid; place-items:center; border:1px solid var(--ink); border-radius:50%; font-family:"Gowun Batang",serif; font-size:23px; }
+.brand > span:last-child { display:flex; flex-direction:column; }
+.brand strong { font:700 16px/1 "Manrope",sans-serif; letter-spacing:.08em; }
+.brand small { margin-top:5px; font-size:9px; letter-spacing:.12em; }
+.nav { display:flex; gap:36px; font:600 12px "Manrope",sans-serif; letter-spacing:.12em; }
+.nav a { position:relative; }
+.nav a:after { content:""; position:absolute; left:0; right:100%; bottom:-8px; height:1px; background:var(--ink); transition:.2s; }
+.nav a:hover:after { right:0; }
+.header-actions { justify-self:end; display:flex; gap:5px; }
+.icon-button { width:38px; height:38px; border:0; background:transparent; display:grid; place-items:center; cursor:pointer; position:relative; }
+.cart span { position:absolute; right:-1px; top:0; min-width:16px; height:16px; border-radius:20px; background:var(--terra); color:white; font-size:9px; display:grid; place-items:center; }
+.menu-button { display:none; }
+
+.hero { min-height:620px; display:grid; grid-template-columns:43% 57%; background:var(--cream); }
+.hero-copy { padding:100px 4vw 80px 8vw; display:flex; flex-direction:column; justify-content:center; }
+.eyebrow, .section-heading p, .story-copy > p:first-child { font:600 11px "Manrope",sans-serif; letter-spacing:.22em; color:var(--terra); }
+.hero h1 { margin:24px 0 22px; font:400 64px/1.08 "Gowun Batang",serif; letter-spacing:-.045em; }
+.hero h1 em { color:var(--terra); font-style:normal; }
+.hero-text { max-width:430px; color:#685f57; line-height:1.9; font-size:15px; }
+.hero-buttons { display:flex; align-items:center; gap:28px; margin-top:38px; }
+.button { min-height:48px; display:inline-flex; align-items:center; justify-content:center; gap:18px; border:1px solid var(--ink); padding:0 22px; font:600 11px "Manrope",sans-serif; letter-spacing:.12em; cursor:pointer; }
+.button.dark { background:var(--ink); color:white; }
+.text-link { border-bottom:1px solid currentColor; padding-bottom:3px; font-size:13px; }
+.hero-image { position:relative; min-height:620px; overflow:hidden; }
+.hero-image img { width:100%; height:100%; object-fit:cover; }
+.hero-stamp { position:absolute; right:30px; bottom:30px; width:100px; height:100px; border-radius:50%; background:#faf7f1; display:grid; place-items:center; text-align:center; font:700 11px/1.3 "Manrope",sans-serif; letter-spacing:.16em; transform:rotate(8deg); }
+
+.benefit { background:var(--terra); color:white; display:grid; grid-template-columns:32% 68%; padding:55px 7vw; }
+.benefit-title p { margin:0 0 14px; font:600 10px "Manrope",sans-serif; letter-spacing:.2em; }
+.benefit-title h2 { max-width:300px; margin:0; font:400 28px/1.35 "Gowun Batang",serif; }
+.benefit-grid { display:grid; grid-template-columns:repeat(3,1fr); border-left:1px solid rgba(255,255,255,.35); }
+.benefit-grid article { padding:8px 35px; border-right:1px solid rgba(255,255,255,.35); }
+.benefit-grid b { font:500 11px "Manrope",sans-serif; }
+.benefit-grid h3 { margin:16px 0 8px; font-size:15px; }
+.benefit-grid p { margin:0; color:rgba(255,255,255,.78); font-size:12px; line-height:1.7; }
+
+.section { padding:100px 7vw; }
+.section-heading { display:flex; justify-content:space-between; align-items:end; margin-bottom:38px; }
+.section-heading h2 { margin:8px 0 0; font:400 38px "Gowun Batang",serif; }
+.section-heading > a { display:flex; align-items:center; gap:8px; font-size:12px; border-bottom:1px solid var(--ink); padding-bottom:4px; }
+.category-grid { display:grid; grid-template-columns:repeat(6,1fr); gap:18px; }
+.category-card div { aspect-ratio:3/4; position:relative; overflow:hidden; background:var(--cream); }
+.category-card img { width:100%; height:100%; object-fit:cover; transition:.5s; }
+.category-card:hover img { transform:scale(1.035); }
+.category-card div span { position:absolute; left:10px; top:10px; background:rgba(250,247,241,.9); width:27px; height:27px; display:grid; place-items:center; font:600 9px "Manrope",sans-serif; }
+.category-card h3 { margin:14px 0 3px; font:700 16px "Gowun Batang",serif; }
+.category-card p { margin:0; color:#81776e; font-size:11px; }
+
+.story { display:grid; grid-template-columns:58% 42%; min-height:520px; background:#e7ded1; }
+.story-image img { width:100%; height:100%; object-fit:cover; }
+.story-copy { padding:80px 8vw 80px 5vw; display:flex; flex-direction:column; justify-content:center; }
+.story-copy h2 { margin:18px 0 26px; font:400 42px/1.25 "Gowun Batang",serif; }
+.story-copy > p:not(:first-child) { color:#625950; line-height:1.9; font-size:14px; }
+.story-copy .text-link { width:max-content; margin-top:22px; }
+
+.products { background:#fffdfa; }
+.filter-list { display:flex; gap:6px; }
+.filter-list button { border:1px solid var(--line); background:transparent; padding:9px 13px; font-size:11px; cursor:pointer; }
+.filter-list button.active { background:var(--ink); color:white; border-color:var(--ink); }
+.product-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:42px 22px; }
+.product-image { position:relative; aspect-ratio:4/5; background:var(--cream); overflow:hidden; }
+.product-image img { width:100%; height:100%; object-fit:cover; }
+.badge { position:absolute; left:12px; top:12px; background:white; padding:7px 9px; font:700 9px "Manrope",sans-serif; letter-spacing:.08em; }
+.heart { position:absolute; right:12px; top:12px; width:38px; height:38px; border:0; border-radius:50%; background:white; display:grid; place-items:center; cursor:pointer; }
+.heart.liked { color:var(--terra); fill:var(--terra); }
+.quick-add { position:absolute; left:12px; right:12px; bottom:12px; height:42px; border:0; background:rgba(40,35,31,.94); color:white; transform:translateY(60px); transition:.25s; cursor:pointer; font-size:12px; }
+.product-card:hover .quick-add { transform:none; }
+.product-info { padding-top:14px; }
+.product-info > p { margin:0 0 7px; color:var(--terra); font-size:11px; }
+.product-info > p span { color:#91877e; }
+.product-info h3 { margin:0 0 8px; font:700 17px "Gowun Batang",serif; }
+.rating { font-size:11px; color:#b88035; }
+.rating span { color:#91877e; margin-left:5px; }
+.price { display:flex; align-items:center; gap:9px; margin-top:10px; }
+.price strong { font:700 15px "Manrope",sans-serif; }
+.price del { color:#aaa098; font-size:12px; }
+
+footer { background:#29231f; color:white; display:grid; grid-template-columns:1fr 1fr; gap:32px; padding:70px 7vw 35px; }
+.footer-brand .brand-mark { border-color:white; }
+footer > p { justify-self:end; font:400 24px "Gowun Batang",serif; }
+footer > div { display:flex; gap:20px; font-size:11px; }
+footer > small { justify-self:end; color:#aaa29d; }
+
+.search-overlay { position:fixed; inset:0; z-index:100; background:rgba(250,247,241,.98); display:grid; place-items:center; }
+.search-overlay .close { position:absolute; right:4vw; top:35px; border:0; background:none; cursor:pointer; }
+.search-overlay > div { width:min(660px,86vw); }
+.search-overlay > div > p { font:600 11px "Manrope",sans-serif; letter-spacing:.18em; color:var(--terra); }
+.search-field { display:flex; align-items:center; gap:15px; border-bottom:2px solid var(--ink); margin:25px 0; }
+.search-field input { width:100%; height:70px; border:0; outline:0; background:transparent; font:400 24px "Gowun Batang",serif; }
+.search-overlay .button { border:0; width:max-content; }
+
+@media (max-width: 980px) {
+  .notice { height:32px; }
+  .header { top:32px; height:76px; }
+  .top-banner { margin-top:108px; }
+  .header { grid-template-columns:1fr auto; height:76px; }
+  .nav { position:absolute; left:0; right:0; top:76px; display:none; background:var(--paper); border-bottom:1px solid var(--line); padding:25px 5vw; }
+  .nav.open { display:grid; }
+  .menu-button { display:grid; }
+  .hero { grid-template-columns:1fr; }
+  .hero-copy { padding:70px 7vw; order:2; }
+  .hero h1 { font-size:52px; }
+  .hero-image { min-height:500px; }
+  .benefit { grid-template-columns:1fr; gap:30px; }
+  .category-grid { grid-template-columns:repeat(3,1fr); }
+  .story { grid-template-columns:1fr; }
+  .story-image { height:420px; }
+  .product-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media (max-width: 640px) {
+  .notice { height:32px; font-size:10px; }
+  .header { padding:0 16px; }
+  .brand-mark { width:36px; height:36px; }
+  .brand-logo { height:46px; }
+  .brand strong { font-size:13px; }
+  .desktop-only { display:none; }
+  .hero-image { min-height:390px; }
+  .hero-copy { padding:55px 24px; }
+  .hero h1 { font-size:43px; }
+  .hero-buttons { align-items:flex-start; flex-direction:column; }
+  .hero-stamp { width:82px; height:82px; right:16px; bottom:16px; font-size:9px; }
+  .benefit { padding:45px 24px; }
+  .benefit-grid { grid-template-columns:1fr; border-left:0; }
+  .benefit-grid article { border-right:0; border-top:1px solid rgba(255,255,255,.35); padding:22px 0; }
+  .section { padding:70px 20px; }
+  .section-heading { align-items:flex-start; gap:20px; }
+  .section-heading h2 { font-size:31px; }
+  .category-grid { grid-template-columns:repeat(2,1fr); gap:22px 12px; }
+  .story-image { height:330px; }
+  .story-copy { padding:55px 24px; }
+  .story-copy h2 { font-size:34px; }
+  .products .section-heading { flex-direction:column; }
+  .filter-list { width:100%; overflow-x:auto; }
+  .product-grid { grid-template-columns:repeat(2,1fr); gap:30px 10px; }
+  .quick-add { transform:none; height:38px; }
+  .product-info h3 { font-size:14px; }
+  footer { grid-template-columns:1fr; padding:55px 24px 30px; }
+  footer > p, footer > small { justify-self:start; }
+}
